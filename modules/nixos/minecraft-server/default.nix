@@ -14,7 +14,7 @@
         jre_headless = pkgs.jdk25_headless;
       };
 
-      jvmOpts = "-Xmx2G -XX:UseAVX=2";
+      jvmOpts = "-Xmx2G";
 
       serverProperties = {
         server-port = 25565;
